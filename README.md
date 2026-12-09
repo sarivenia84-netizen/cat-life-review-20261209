@@ -1,0 +1,7 @@
+# Your Cat's One-Line Review of Your Life Choices — Entry
+
+This repository is a make.fun bounty entry for "Your Cat's One-Line Review of Your Life Choices" (slug `u-azazex-your-cat-s-one-line-review-of-your-life-101bca70`). Running `python3 main.py` writes the cat's one-line review of your life choices to `/output/entry.txt`; set `MAKEFUN_OUTPUT_DIR` to write it somewhere else.
+
+[![make.fun · u-azazex-your-cat-s-one-line-review-of-your-life-101bca70](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![rank](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/sarivenia84-netizen/cat-life-review-20261209/rank.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
+[![reward](https://make.fun/badge/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70/sarivenia84-netizen/cat-life-review-20261209/reward.svg)](https://make.fun/bounty/u-azazex-your-cat-s-one-line-review-of-your-life-101bca70?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-cat-s-one-line-review-of-your-life-101bca70)
