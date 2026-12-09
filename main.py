@@ -6,7 +6,7 @@ Writes the cat's one-line review to /output/entry.txt.
 
 import os
 
-REVIEW_LINE = "Her candle business has made the apartment smell like pumpkin in every season. I have logged this under habitat loss."
+REVIEW = "Her candle business has made the apartment smell like pumpkin in every season. I have logged this under habitat loss."
 
 
 def main():
@@ -14,8 +14,8 @@ def main():
     os.makedirs(output_dir, exist_ok=True)
     entry_path = os.path.join(output_dir, "entry.txt")
     with open(entry_path, "w", encoding="utf-8") as f:
-        f.write(REVIEW_LINE + "\n")
-    print(REVIEW_LINE)
+        f.write(REVIEW + "\n")
+    print(REVIEW)
 
 
 if __name__ == "__main__":
